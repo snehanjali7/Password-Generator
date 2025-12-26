@@ -33,7 +33,7 @@ function App() {
   }, [length, numAllowed, charAllowed, passwordGenerator]);
   return (
     <>
-      <h1 className="text-4xl text-center text-white my-6">
+      <h1 className="text-4xl text-center text-white mt-24 mb-10">
         Password Generator
       </h1>
 
